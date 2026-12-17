@@ -1,0 +1,15 @@
+{
+  "title": "My Stupefy Site",
+  "description": "Posts and pages written in Markdown, built with Stupefy.",
+  "url": "https://example.com",
+  "contentDir": "content",
+  "outputDir": "dist",
+  "assetsDir": "assets",
+  "theme": "default",
+  "postsPerPage": 10,
+  "includeDrafts": false,
+  "navigation": [
+    { "label": "Home", "url": "/" },
+    { "label": "About", "url": "/about/" }
+  ]
+}

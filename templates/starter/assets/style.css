@@ -1,0 +1,19 @@
+/*
+ * Your own styles, applied on top of the theme.
+ *
+ * The theme already takes care of layout, fonts and colours, so this file starts almost
+ * empty. Add whatever you want to change here. Like everything else in assets/, it is
+ * copied into the built site unchanged.
+ */
+
+/* Keep large images and videos inside the page on narrow screens. */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Let long lines of code scroll sideways instead of stretching the page. */
+pre {
+  overflow-x: auto;
+}
